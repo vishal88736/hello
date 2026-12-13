@@ -1,0 +1,4 @@
+# No third-party Python dependencies: standard library only (Python >= 3.11).
+# System tools: ffmpeg/ffprobe (video frame extraction for creative inspection).
+# One configured LLM backend is required at run time (see README.md):
+#   antigravity-cli (agy, signed in) | codex-cli | opencode-cli | http API env vars.

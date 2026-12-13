@@ -1,0 +1,23 @@
+# Challenge submission & transcript rules (AGENTS.md / SUBMISSION.md)
+/log.txt
+/output.csv
+/code.zip
+/chat_transcript.zip
+/agent-trace.zip
+/agent-trace/
+/submission-stage/
+
+# Runtime traces & caches
+/sample_traces/
+/code/traces/
+/code/.cache/
+
+# Python & local environments / secrets
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.key
+*.pem
